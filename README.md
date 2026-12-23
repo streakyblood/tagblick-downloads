@@ -8,7 +8,7 @@ Deine iCloud-Kalender auf dem Windows-PC, in der Bedienung angelehnt an das iPho
 
 Alle Termine in den Bildern sind erfunden. Die App ist ein privates Projekt und stammt nicht von Apple oder Anthropic.
 
-**Inhalt:** [So sieht es aus](#so-sieht-es-aus) · [So funktioniert es](#so-funktioniert-es) · [Installieren](#installieren) · [Aufbau](#aufbau) · [Updates](#updates) · [Gut zu wissen](#gut-zu-wissen)
+**Inhalt:** [So sieht es aus](#so-sieht-es-aus) · [So funktioniert es](#so-funktioniert-es) · [Installieren](#installieren) · [Aufbau](#aufbau) · [Updates](#updates) · [Datenschutz](#datenschutz) · [Gut zu wissen](#gut-zu-wissen)
 
 ## So sieht es aus
 
@@ -91,7 +91,20 @@ Solange ein Update offen ist, hat das Symbol neben der Uhr und in der Taskleiste
 
 Von Hand geht es per Rechtsklick auf das Symbol neben der Uhr und „Nach Updates suchen“. Im selben Menü steht deine Version.
 
+## Datenschutz
+Deine Termine liegen in deiner iCloud und verschlüsselt auf deinem PC. Der Entwickler bekommt keine Daten, und es gibt keine Nutzungsstatistik. Mit diesen Stellen spricht die App:
+
+| Wohin | Was | Wann |
+| --- | --- | --- |
+| **Apple (iCloud)** | Anmeldung mit dem app-spezifischen Passwort, Termine, Namen und Geburtstage aus den Kontakten | Solange die App läuft. Geburtstage werden nur gelesen und nicht gespeichert. |
+| **Anthropic (Claude)** | Deine Frage, die letzten Fragen und Antworten, Kalendernamen und die Termine, die Claude dafür nachschlägt | Nur wenn du Claude eingerichtet hast und etwas fragst |
+| **Microsoft oder Google** | Die Tonaufnahme deiner Spracheingabe, je nachdem ob das Fenster in Edge oder Chrome läuft | Nur nach deiner Zustimmung und solange du sprichst |
+| **GitHub** | Die Abfrage nach einer neuen Version, dabei sieht GitHub wie jede Webseite deine Internetadresse | Beim Start, danach einmal am Tag und beim Herunterladen |
+
+Der Fehlerbericht aus den Einstellungen wird nur auf deinem PC gespeichert. Titel, Kalendernamen, E-Mail-Adressen und Passwörter nimmt die App vorher heraus. Schau trotzdem kurz hinein, bevor du ihn weitergibst.
+
 ## Gut zu wissen
+- Änderungen vom iPhone erscheinen meist nach wenigen Sekunden, solange das Fenster zu sehen ist. Beim Zurückkehren ins Fenster fragt die App sofort nach.
 - Gelöschte Termine sind auch auf dem iPhone weg.
 - Zum Beenden klickst du mit der rechten Maustaste auf das Symbol neben der Uhr und dann auf „Beenden“.
 - Entfernen kannst du die App in den Windows-Einstellungen unter „Apps“ bei „Tagblick Kalender“. Dabei wählst du, ob auch deine Daten gelöscht werden.
