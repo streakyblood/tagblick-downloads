@@ -23,7 +23,7 @@ Das Passwort bleibt verschlüsselt auf deinem PC und geht nur an Apple. Du kanns
 Du kannst den Schritt überspringen. Mit einem eigenen API-Schlüssel aus der Claude Console kannst du Termine auch per Text abfragen und vorschlagen lassen. Das kostet Guthaben, und die dafür nötigen Termine gehen an Anthropic.
 
 ## Gut zu wissen
-- Das Symbol liegt neben der Uhr. Rechtsklick: öffnen, nach Updates suchen, beenden.
+- Das Symbol liegt neben der Uhr. Rechtsklick: Version ansehen, öffnen, nach Updates suchen, beenden.
 - Gibt es eine neue Version, fragt die App. Deine Anmeldung bleibt erhalten.
 - Änderungen gelten sofort auch auf deinem iPhone. Gelöschte Termine sind dort ebenfalls weg.
 - Entfernen: Windows-Einstellungen, „Apps“, „Tagblick Kalender“. Dabei wählst du, ob auch deine Daten gelöscht werden.
