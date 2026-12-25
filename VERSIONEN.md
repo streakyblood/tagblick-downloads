@@ -2,6 +2,12 @@
 
 Was in jeder Version neu ist, die neueste zuerst.
 
+## 1.0.6 (25.12.2026)
+
+- Kleine Karte mit Stecknadel im Termin, kostenlos und abschaltbar
+- Getippte Orte per Klick auf der Karte suchen
+- Beim Wechsel in einen anderen Kalender erscheint ein Termin nicht mehr kurz doppelt
+
 ## 1.0.5 (25.12.2026)
 
 - Einladungen annehmen, mit „Vielleicht“ beantworten oder ablehnen
