@@ -39,6 +39,13 @@ Zieh einen Termin mit der Maus an eine andere Stelle. Er folgt dem Zeiger und ra
 
 ![Ausgewählter Termin in kräftiger Farbe mit zwei Punkten und Menü](bilder/verschieben.png)
 
+### Personen einladen
+Öffne einen eigenen Termin und klicke auf **Personen einladen**. Tippe einen Namen aus deinen iCloud-Kontakten und wähle die Person aus der Liste, oder gib eine E-Mail-Adresse ein. Klicke dann auf **Einladung senden**. Erst dann verschickt iCloud die Einladung in deinem Namen, zurückholen lässt sie sich nicht. Im Termin siehst du danach, wer zugesagt hat. Über das ✕ neben einem Namen lädst du jemanden wieder aus.
+
+Bei einer Serie gilt die Einladung für alle Termine. In schreibgeschützten Kalendern, bei fremden Einladungen und bei Terminen mit Anhang, deren Hinweise iCloud nicht weitergibt, lädst du bitte am iPhone ein. Claude kann niemanden einladen und sieht deine Kontakte nicht.
+
+Steht bei einer Person „Keine E-Mail-Adresse gespeichert“, ergänze sie in den Kontakten am iPhone.
+
 ### Einladungen beantworten
 Legt iCloud eine Einladung in deinen Kalender, zeigt der Eingang unten in der Mitte eine Zahl. Dort kannst du annehmen, „Vielleicht“ wählen oder ablehnen. Offene Einladungen sind im Kalender gestrichelt, abgelehnte stehen nur noch im Eingang. Einladungen, die nur als E-Mail ankommen, beantwortest du weiter in deinem E-Mail-Programm.
 
@@ -113,11 +120,11 @@ Deine Termine liegen in deiner iCloud und verschlüsselt auf deinem PC. Der Entw
 
 | Wohin | Was | Wann |
 | --- | --- | --- |
-| **Apple (iCloud)** | Anmeldung mit dem app-spezifischen Passwort, Termine, Namen und Geburtstage aus den Kontakten | Solange die App läuft. Geburtstage werden nur gelesen und nicht gespeichert. |
+| **Apple (iCloud)** | Anmeldung mit dem app-spezifischen Passwort, Termine, Namen und Geburtstage aus den Kontakten, beim Einladen auch E-Mail-Adressen | Solange die App läuft, die E-Mail-Adressen erst, wenn du „Personen einladen“ öffnest. Kontakte werden nur gelesen und nicht gespeichert. |
 | **Apple Karten** | Der Ort des Termins | Nur wenn du auf „In Apple Karten öffnen“ klickst |
 | **OpenFreeMap (Karte)** | Deine Internetadresse und der Kartenausschnitt um den Ort, nicht der Termin | Wenn du einen Termin mit Karte öffnest. Abschaltbar in den Einstellungen |
 | **Photon von komoot (Ortssuche)** | Deine Internetadresse, der Text im Feld „Ort“ und deine grobe Gegend, auf etwa 100 km gerundet | Nur wenn du auf „Auf Karte zeigen“ klickst |
-| **Einladende und Eingeladene** | Deine Antwort oder eine Änderung, verschickt von iCloud | Nur wenn du auf eine Einladung antwortest oder einen Termin mit Eingeladenen änderst oder löschst |
+| **Einladende und Eingeladene** | Deine Antwort, deine Einladung mit Titel, Zeit, Ort und Notizen oder eine Änderung, verschickt von iCloud | Nur wenn du jemanden einlädst oder auslädst, auf eine Einladung antwortest oder einen Termin mit Eingeladenen änderst oder löschst |
 | **Anthropic (Claude)** | Deine Frage, die letzten Fragen und Antworten, Kalendernamen und die Termine, die Claude dafür nachschlägt | Nur wenn du Claude eingerichtet hast und etwas fragst |
 | **Microsoft oder Google** | Die Tonaufnahme deiner Spracheingabe, je nachdem ob das Fenster in Edge oder Chrome läuft | Nur nach deiner Zustimmung und solange du sprichst |
 | **GitHub** | Die Abfrage nach einer neuen Version, dabei sieht GitHub wie jede Webseite deine Internetadresse | Beim Start, danach einmal am Tag und beim Herunterladen |
