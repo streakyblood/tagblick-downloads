@@ -29,6 +29,11 @@ Du kannst auch einen Link eintragen. Im Termin öffnest du ihn mit einem Klick, 
 
 ![Formular für ein neues Ereignis mit Zeit, Wiederholung, Kalender und Hinweis](bilder/neuer-termin.png)
 
+### Karte im Termin
+Hat ein Termin einen Ort, siehst du ihn auf einer kleinen Karte mit Stecknadel. Du kannst sie verschieben und mit Plus und Minus vergrößern. Orte, die du am iPhone aus den Vorschlägen gewählt hast, erscheinen sofort. Bei selbst getippten Orten klickst du auf „Auf Karte zeigen“. Die Karte lässt sich in den Einstellungen ausschalten.
+
+![Termin mit kleiner Karte und roter Stecknadel in der Leipziger Innenstadt](bilder/karte.png)
+
 ### Termine verschieben
 Zieh einen Termin mit der Maus an eine andere Stelle. Er folgt dem Zeiger und rastet auf die Viertelstunde ein. Hältst du ihn kurz gedrückt, erscheinen zwei Punkte: Mit dem oberen änderst du den Beginn, mit dem unteren das Ende. Am Touchbildschirm zuerst halten, dann ziehen. Direkt danach kannst du alles rückgängig machen.
 
@@ -110,6 +115,8 @@ Deine Termine liegen in deiner iCloud und verschlüsselt auf deinem PC. Der Entw
 | --- | --- | --- |
 | **Apple (iCloud)** | Anmeldung mit dem app-spezifischen Passwort, Termine, Namen und Geburtstage aus den Kontakten | Solange die App läuft. Geburtstage werden nur gelesen und nicht gespeichert. |
 | **Apple Karten** | Der Ort des Termins | Nur wenn du auf „In Apple Karten öffnen“ klickst |
+| **OpenFreeMap (Karte)** | Deine Internetadresse und der Kartenausschnitt um den Ort, nicht der Termin | Wenn du einen Termin mit Karte öffnest. Abschaltbar in den Einstellungen |
+| **Photon von komoot (Ortssuche)** | Deine Internetadresse, der Text im Feld „Ort“ und deine grobe Gegend, auf etwa 100 km gerundet | Nur wenn du auf „Auf Karte zeigen“ klickst |
 | **Einladende und Eingeladene** | Deine Antwort oder eine Änderung, verschickt von iCloud | Nur wenn du auf eine Einladung antwortest oder einen Termin mit Eingeladenen änderst oder löschst |
 | **Anthropic (Claude)** | Deine Frage, die letzten Fragen und Antworten, Kalendernamen und die Termine, die Claude dafür nachschlägt | Nur wenn du Claude eingerichtet hast und etwas fragst |
 | **Microsoft oder Google** | Die Tonaufnahme deiner Spracheingabe, je nachdem ob das Fenster in Edge oder Chrome läuft | Nur nach deiner Zustimmung und solange du sprichst |
