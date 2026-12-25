@@ -2,6 +2,11 @@
 
 Was in jeder Version neu ist, die neueste zuerst.
 
+## 1.0.7 (25.12.2026)
+
+- Andere zu einem eigenen Termin einladen und wieder ausladen
+- Personen dafür aus den iCloud-Kontakten auswählen
+
 ## 1.0.6 (25.12.2026)
 
 - Kleine Karte mit Stecknadel im Termin, kostenlos und abschaltbar
