@@ -13,7 +13,7 @@ Alle Termine in den Bildern sind erfunden. Die App ist ein privates Projekt und 
 ## So sieht es aus
 
 ### Die Woche im Blick
-Jeder Kalender behält seine Farbe aus iCloud. Mehrtägige Termine und Feiertage stehen oben, die rote Linie zeigt die aktuelle Uhrzeit. Unten rechts wechselst du zwischen Tag, Woche und Monat.
+Jeder Kalender behält seine Farbe aus iCloud. Mehrtägige Termine und Feiertage stehen oben, die rote Linie zeigt die aktuelle Uhrzeit. Oben rechts wechselst du zwischen Tag, Woche und Monat. Der runde Knopf unten links zeigt das heutige Datum und bringt dich zu heute zurück.
 
 ![Wochenansicht mit ganztägigen Terminen, Feiertagen und aktueller Uhrzeit](bilder/woche.png)
 
@@ -23,12 +23,24 @@ Die App folgt der Einstellung von Windows.
 ![Dieselbe Woche in dunkler Darstellung](bilder/woche-dunkel.png)
 
 ### Termine anlegen
-Ein Klick auf das Plus oben rechts öffnet das Formular. Mit dem roten Haken wird gespeichert, danach steht der Termin auch auf deinem iPhone. Wie lang ein neuer Termin zuerst ist, wählst du in den Einstellungen (Zahnrad unten rechts).
+Ein Klick auf das Plus unten rechts öffnet das Formular. Mit dem roten Haken wird gespeichert, danach steht der Termin auch auf deinem iPhone. Wie lang ein neuer Termin zuerst ist, wählst du in den Einstellungen (Zahnrad oben rechts).
+
+Du kannst auch einen Link eintragen. Im Termin öffnest du ihn mit einem Klick, ebenso den Ort in Apple Karten. Wegzeit, Anhänge, Eingeladene und Wiederholung zeigt die App an.
 
 ![Formular für ein neues Ereignis mit Zeit, Wiederholung, Kalender und Hinweis](bilder/neuer-termin.png)
 
+### Termine verschieben
+Zieh einen Termin mit der Maus an eine andere Stelle. Er folgt dem Zeiger und rastet auf die Viertelstunde ein. Hältst du ihn kurz gedrückt, erscheinen zwei Punkte: Mit dem oberen änderst du den Beginn, mit dem unteren das Ende. Am Touchbildschirm zuerst halten, dann ziehen. Direkt danach kannst du alles rückgängig machen.
+
+![Ausgewählter Termin in kräftiger Farbe mit zwei Punkten und Menü](bilder/verschieben.png)
+
+### Einladungen beantworten
+Legt iCloud eine Einladung in deinen Kalender, zeigt der Eingang unten in der Mitte eine Zahl. Dort kannst du annehmen, „Vielleicht“ wählen oder ablehnen. Offene Einladungen sind im Kalender gestrichelt, abgelehnte stehen nur noch im Eingang. Einladungen, die nur als E-Mail ankommen, beantwortest du weiter in deinem E-Mail-Programm.
+
+![Eingang mit zwei offenen Einladungen und den Knöpfen Annehmen, Vielleicht und Ablehnen](bilder/eingang.png)
+
 ### Kalender ein- und ausblenden
-Das Kalendersymbol unten rechts zeigt alle deine Kalender. Steht „Nur lesen“ dabei, kann die App dort nichts ändern.
+Das Kalendersymbol unten in der Mitte zeigt alle deine Kalender. Steht „Nur lesen“ dabei, kann die App dort nichts ändern.
 
 ![Liste der Kalender mit Häkchen in den Kalenderfarben](bilder/kalenderliste.png)
 
@@ -97,6 +109,8 @@ Deine Termine liegen in deiner iCloud und verschlüsselt auf deinem PC. Der Entw
 | Wohin | Was | Wann |
 | --- | --- | --- |
 | **Apple (iCloud)** | Anmeldung mit dem app-spezifischen Passwort, Termine, Namen und Geburtstage aus den Kontakten | Solange die App läuft. Geburtstage werden nur gelesen und nicht gespeichert. |
+| **Apple Karten** | Der Ort des Termins | Nur wenn du auf „In Apple Karten öffnen“ klickst |
+| **Einladende und Eingeladene** | Deine Antwort oder eine Änderung, verschickt von iCloud | Nur wenn du auf eine Einladung antwortest oder einen Termin mit Eingeladenen änderst oder löschst |
 | **Anthropic (Claude)** | Deine Frage, die letzten Fragen und Antworten, Kalendernamen und die Termine, die Claude dafür nachschlägt | Nur wenn du Claude eingerichtet hast und etwas fragst |
 | **Microsoft oder Google** | Die Tonaufnahme deiner Spracheingabe, je nachdem ob das Fenster in Edge oder Chrome läuft | Nur nach deiner Zustimmung und solange du sprichst |
 | **GitHub** | Die Abfrage nach einer neuen Version, dabei sieht GitHub wie jede Webseite deine Internetadresse | Beim Start, danach einmal am Tag und beim Herunterladen |
@@ -104,6 +118,8 @@ Deine Termine liegen in deiner iCloud und verschlüsselt auf deinem PC. Der Entw
 Der Fehlerbericht aus den Einstellungen wird nur auf deinem PC gespeichert. Titel, Kalendernamen, E-Mail-Adressen und Passwörter nimmt die App vorher heraus. Schau trotzdem kurz hinein, bevor du ihn weitergibst.
 
 ## Gut zu wissen
+- Was in jeder Version neu ist, steht in der [Versionsliste](VERSIONEN.md).
+- Bei manchen Terminen mit Anhang gibt iCloud Hinweise und Wegzeit nicht weiter. Damit nichts verloren geht, lassen sie sich hier nur ansehen, kopieren und löschen. Ändern kannst du sie am iPhone.
 - Änderungen vom iPhone erscheinen meist nach wenigen Sekunden, solange das Fenster zu sehen ist. Beim Zurückkehren ins Fenster fragt die App sofort nach.
 - Gelöschte Termine sind auch auf dem iPhone weg.
 - Zum Beenden klickst du mit der rechten Maustaste auf das Symbol neben der Uhr und dann auf „Beenden“.
